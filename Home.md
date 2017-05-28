@@ -9,18 +9,25 @@
 # Definition of Done 
 
 ## Database Storage
-- Display Links - **get_all_links(u_auth: string)**
+- Display Links - **get_all_links(u_auth: varchar(50))**
     - By default displays all links in database
     - Orders by importance
-- Create Link - **create_link(link_name: varchar(50), 
-                              link_url: varchar(50),
+- Create Link - **create_link(link_name: varchar(50),   
+                              link_url: varchar(1000),  
                               u_auth: varchar(50))**
     - Link should have Name and URL
     - Links should not be created without Name or URL
-- Update Link - **update_link()**
-    - When link is clicked, maintains statistics about most recently visited
+- Update Link - **update_link(link_id: varchar(50),  
+                              link_name: varchar(50),  
+                              link_url: varchar(1000),  
+                              u_auth: varchar(50))**
+    - Link should be updated with new parameters
+    - If parameter is null, it should not be modified
 - Delete Link
     - Link should be removed from database
+- Click Link
+    - When link is clicked, maintains statistics about most recently visited
+
 
 ## API Routes
 
