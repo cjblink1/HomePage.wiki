@@ -77,7 +77,7 @@ id_token: string
 link_id: number  
 
 Updates link modified entry to most recently modified.  
-If id_token is invalid, send error code 1.
+If id_token is invalid, send error code 1.  
 If link_id is invalid, send error code 3.
 
 ## Front End
