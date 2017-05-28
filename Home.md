@@ -17,21 +17,23 @@
                               u_auth: varchar(50))**
     - Link should have Name and URL
     - Links should not be created without Name or URL
-- Update Link - **update_link(link_id: varchar(50),  
+- Update Link - **update_link(link_id: integer,  
                               link_name: varchar(50),  
                               link_url: varchar(1000),  
                               u_auth: varchar(50))**
     - Link should be updated with new parameters
     - If parameter is null, it should not be modified
-- Delete Link
+- Delete Link - **delete_link(link_id: integer,  
+                              u_auth: varchar(50))**
     - Link should be removed from database
-- Click Link
+- Click Link - **click_link(link_id: integer,  
+u_auth: varchar(50))**
     - When link is clicked, maintains statistics about most recently visited
 
 
 ## API Routes
 
-### GET /api/links
+### GET /api/links/id_token/:id_token
 **Parameters**:   
 id_token: string
 
@@ -60,13 +62,22 @@ If id_token is invalid, send error code 1.
 If link_url is present and invalid, send error code 2.  
 If link_id is not valid, send error code 3.
 
-### DELETE /api/links
+### DELETE /api/links/link_id/:link_id/id_token/:id_token
 **Parameters**:  
 id_token: string  
-link_id: string
+link_id: number
 
 Deletes a link associated with the given user.  
 If id_token is invalid, send error code 1.  
+If link_id is invalid, send error code 3.
+
+### POST /api/links/click/
+**Parameters**:  
+id_token: string  
+link_id: number  
+
+Updates link modified entry to most recently modified.  
+If id_token is invalid, send error code 1.
 If link_id is invalid, send error code 3.
 
 ## Front End
@@ -76,6 +87,11 @@ If link_id is invalid, send error code 3.
     - Clicking on the link should result in:
         - A backend update to record that the link was clicked
         - Navigation away from the app to the new link
+- Updating links
+    - Each link should have a button that enables editing
+    - The user should be able to change the name and url of each link
+    - The user should be able to save changes to the link
+    - When the user saves changes, the link is updated and the user is redirected to the main page
 
 ## Error Codes
 1 - Invalid id_token  
