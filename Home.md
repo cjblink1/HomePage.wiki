@@ -15,7 +15,7 @@
     - Orders by importance
     - If u_auth does not belong to a registered user, return error code 4
     - Needs DB
-    - [Needs DB Connector](00cf351)
+    - [Needs DB Connector](https://github.com/cjblink1/HomePage/commit/00cfe51d2337bd61a936e16451ed71a605e9edd0)
     - Needs Input Validator
 - Create Link - **create_link(link_name: varchar(50),   
                               link_url: varchar(1000),  
