@@ -14,6 +14,9 @@
     - Takes in the third party id of the user (ex: google id)
     - Orders by importance
     - If u_auth does not belong to a registered user, return error code 4
+    - Needs DB
+    - Needs DB Connector
+    - Needs Input Validator
 - Create Link - **create_link(link_name: varchar(50),   
                               link_url: varchar(1000),  
                               u_auth: varchar(50))**
