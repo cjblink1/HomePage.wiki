@@ -100,6 +100,6 @@ If link_id is invalid, send error code 3.
 1 - Invalid id_token  
 2 - Invalid link url  
 3 - Invalid link_id  
-4 - Invalid user
+4 - Invalid user  
 5 - Null parameter
 
