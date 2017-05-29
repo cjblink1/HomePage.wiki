@@ -13,11 +13,13 @@
     - By default displays all links in database associated with a particular user
     - Takes in the third party id of the user (ex: google id)
     - Orders by importance
+    - If u_auth does not belong to a registered user, return error code 4
 - Create Link - **create_link(link_name: varchar(50),   
                               link_url: varchar(1000),  
                               u_auth: varchar(50))**
     - Link should have Name and URL
     - Links should not be created without Name or URL
+    - If one or more of the parameters are null, return error code 5.
 - Update Link - **update_link(link_id: integer,  
                               link_name: varchar(50),  
                               link_url: varchar(1000),  
@@ -98,5 +100,6 @@ If link_id is invalid, send error code 3.
 1 - Invalid id_token  
 2 - Invalid link url  
 3 - Invalid link_id  
-4 - 
+4 - Invalid user
+5 - Null parameter
 
