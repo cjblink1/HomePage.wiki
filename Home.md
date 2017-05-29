@@ -9,8 +9,9 @@
 # Definition of Done 
 
 ## Database Storage
-- Display Links - **get_all_links(u_auth: varchar(50))**
-    - By default displays all links in database
+- Display Links - **get_links_of_user(u_auth: character varying)**
+    - By default displays all links in database associated with a particular user
+    - Takes in the third party id of the user (ex: google id)
     - Orders by importance
 - Create Link - **create_link(link_name: varchar(50),   
                               link_url: varchar(1000),  
