@@ -21,7 +21,7 @@
                               link_url: varchar(1000),  
                               u_auth: varchar(50))**
     - Link should have Name and URL
-    - [Links should not be created without Name or URL (https://github.com/cjblink1/HomePage/commit/855192e9ceab2de4c27382d3d57ca0909fbd137d)
+    - [Links should not be created without Name or URL](https://github.com/cjblink1/HomePage/commit/855192e9ceab2de4c27382d3d57ca0909fbd137d)
     - If one or more of the parameters are null, return error code 5.
 - Update Link - **update_link(link_id: integer,  
                               link_name: varchar(50),  
